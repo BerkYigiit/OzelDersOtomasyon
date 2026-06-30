@@ -1,0 +1,6 @@
+{
+  "name": "Özel Ders Takip Paneli",
+  "description": "Özel ders öğrencilerini, eğitim müfredatlarını, ödeme planlarını ve istatistikleri takip edebileceğiniz profesyonel yönetim paneli.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
